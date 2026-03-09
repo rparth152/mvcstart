@@ -1,0 +1,17 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Emp
+@ViewData["msg"]
+
+@foreach (var obj in (List<Emp>)ViewData["Data"])
+{
+    @obj.ID
+    <br/>
+    @obj.name
+    <br />
+    @obj.salary
+    <br />
+}

@@ -1,0 +1,16 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@ViewBag.msg
+
+@foreach (var obj in ViewBag.emp)
+{
+    @obj.ID
+    <br />
+    @obj.name
+    <br />
+    @obj.salary
+    <br />
+}
